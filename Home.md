@@ -1,10 +1,9 @@
 # **Welcome to the Anti-Icon Wiki**
 
-Some things you will need to do:
+Here are somethings you should do to make the job run as smoothly as possible.
 
 
-
-**Enabling developer mode.**
+## **Enabling developer mode.**
 
 This will allow you to copy the ID's of users, messages, channels, etc.
 
