@@ -1,8 +1,6 @@
-Welcome to the Anti-Icon wiki!
-
-
-
 Some things you will need to do:
+
+
 
 **Enabling developer mode.**
 
